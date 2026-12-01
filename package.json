@@ -1,0 +1,21 @@
+{
+  "name": "worker-static-site-template",
+  "version": "1.0.0",
+  "description": "Cloudflare Worker template for a static site or SPA: static assets, SPA fallback, www to apex redirect, cache headers and security headers.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "build": "tsc --noEmit",
+    "test": "tsc -p tsconfig.test.json && node --test .test-dist/test/*.test.js",
+    "check": "npm run build && npm test && wrangler deploy --dry-run --outdir .wrangler-dry-run",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261121.1",
+    "@types/node": "^22.20.5",
+    "typescript": "^5.9.3",
+    "wrangler": "^4.166.0"
+  }
+}

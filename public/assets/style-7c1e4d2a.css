@@ -1,0 +1,8 @@
+:root { font-family: system-ui, sans-serif; color: #1d2530; background: #f7f8fa; }
+body { max-width: 720px; margin: 0 auto; padding: 2rem 1.25rem; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
+nav a { margin-left: 1rem; color: #0b5cad; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+main { margin: 2.5rem 0; }
+footer { color: #6b7380; font-size: 0.9rem; }
+code { background: #e8ebf0; padding: 0.1rem 0.3rem; border-radius: 4px; }

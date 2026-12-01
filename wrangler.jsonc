@@ -1,0 +1,24 @@
+{
+  // Rename before deploying. Add your domains under "routes" (see README).
+  "name": "worker-static-site-template",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    // Unknown paths return index.html with a 200, so client-side routes load.
+    "not_found_handling": "single-page-application",
+    "html_handling": "auto-trailing-slash",
+    // Run the Worker before the asset lookup. Without this, requests for files
+    // that exist (like /assets/app.js) skip the Worker, so redirects and
+    // headers would not apply to them.
+    "run_worker_first": true
+  },
+  "vars": {
+    "CANONICAL_HOST": "example.com"
+  }
+  // "routes": [
+  //   { "pattern": "example.com", "custom_domain": true },
+  //   { "pattern": "www.example.com", "custom_domain": true }
+  // ]
+}
